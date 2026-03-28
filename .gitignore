@@ -1,0 +1,12 @@
+.env
+.venv/
+.packages/
+__pycache__/
+.pytest_cache/
+pytest-cache-files-*/
+ai-capability-service-liwenliang/
+Technical Assignment.md
+*.pyc
+*.pyo
+*.pyd
+*.zip
